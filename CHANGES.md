@@ -3,3 +3,4 @@
 [2025-02-27 16:17] Configure initial dependencies
 [2025-02-27 17:20] Add dependency configuration
 [2025-03-10 10:46] Implement input parsing
+[2025-03-10 13:42] Implement core module
