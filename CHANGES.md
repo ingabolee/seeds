@@ -6,3 +6,4 @@
 [2025-03-10 13:42] Implement core module
 [2025-03-11 00:25] Add API client module
 [2025-03-11 23:13] Add structured logging
+[2025-03-18 17:12] Add core business logic
