@@ -14,3 +14,4 @@
 [2025-03-25 09:09] Add core business logic
 [2025-03-25 21:40] Add utility functions
 [2025-03-27 23:52] Implement core module
+[2025-03-31 14:00] Implement input parsing
