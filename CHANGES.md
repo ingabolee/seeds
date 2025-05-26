@@ -29,3 +29,4 @@
 [2025-05-13 23:09] Introduce main feature set
 [2025-05-15 13:58] Introduce error handling framework
 [2025-05-15 18:03] Introduce error handling framework
+[2025-05-26 10:52] Add core business logic
