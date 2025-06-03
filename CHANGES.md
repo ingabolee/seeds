@@ -32,3 +32,4 @@
 [2025-05-26 10:52] Add core business logic
 [2025-05-26 16:49] Implement algorithm core
 [2025-06-02 10:11] Implement algorithm core
+[2025-06-03 09:19] Integrate external dependency
