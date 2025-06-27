@@ -37,3 +37,4 @@
 [2025-06-04 20:26] Add core business logic
 [2025-06-04 21:17] Add configuration schema
 [2025-06-05 23:20] Implement core module
+[2025-06-27 16:18] Add configuration schema
