@@ -48,3 +48,4 @@
 [2025-07-22 15:11] Improve readability
 [2025-07-23 14:16] Refactor core module structure
 [2025-07-23 23:44] Improve input validation
+[2025-07-25 11:30] Improve input validation
