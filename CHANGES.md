@@ -60,3 +60,4 @@
 [2025-08-12 16:20] Improve code organization
 [2025-08-12 17:18] Improve readability
 [2025-08-19 14:00] Improve code organization
+[2025-08-19 23:39] Improve module separation
