@@ -63,3 +63,4 @@
 [2025-08-19 23:39] Improve module separation
 [2025-08-20 23:12] Improve code organization
 [2025-08-26 19:57] Improve code organization
+[2025-08-27 09:52] Add edge case handling
