@@ -73,3 +73,4 @@
 [2025-09-16 09:02] Refactor state transitions
 [2025-09-16 11:09] Add parameter validation
 [2025-09-16 11:36] Refactor service layer
+[2025-09-16 17:31] Clean up unused code paths
