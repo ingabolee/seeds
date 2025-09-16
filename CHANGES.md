@@ -72,3 +72,4 @@
 [2025-09-02 10:06] Improve readability
 [2025-09-16 09:02] Refactor state transitions
 [2025-09-16 11:09] Add parameter validation
+[2025-09-16 11:36] Refactor service layer
