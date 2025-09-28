@@ -78,3 +78,4 @@
 [2025-09-26 13:38] Refactor configuration handling
 [2025-09-26 23:54] Refactor output pipeline
 [2025-09-26 23:56] Add edge case handling
+[2025-09-28 19:13] Improve type safety
