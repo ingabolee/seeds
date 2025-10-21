@@ -86,3 +86,4 @@
 [2025-10-20 20:55] Add comprehensive error handling
 [2025-10-20 23:27] Clean up unused code paths
 [2025-10-21 20:39] Consolidate error types
+[2025-10-21 23:50] Improve logging granularity
