@@ -87,3 +87,4 @@
 [2025-10-20 23:27] Clean up unused code paths
 [2025-10-21 20:39] Consolidate error types
 [2025-10-21 23:50] Improve logging granularity
+[2025-10-22 15:11] Add inline documentation
