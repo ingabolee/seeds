@@ -88,3 +88,4 @@
 [2025-10-21 20:39] Consolidate error types
 [2025-10-21 23:50] Improve logging granularity
 [2025-10-22 15:11] Add inline documentation
+[2025-10-28 17:10] Improve module separation
