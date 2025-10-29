@@ -91,3 +91,4 @@
 [2025-10-28 17:10] Improve module separation
 [2025-10-28 21:16] Improve code organization
 [2025-10-29 09:48] Refactor state transitions
+[2025-10-29 14:03] Add parameter validation
