@@ -97,3 +97,4 @@
 [2025-11-10 20:26] Refactor configuration handling
 [2025-11-10 20:43] Improve readability
 [2025-11-17 09:13] Add parameter validation
+[2025-11-17 11:55] Improve module separation
