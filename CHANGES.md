@@ -96,3 +96,4 @@
 [2025-11-10 10:31] Refactor output pipeline
 [2025-11-10 20:26] Refactor configuration handling
 [2025-11-10 20:43] Improve readability
+[2025-11-17 09:13] Add parameter validation
