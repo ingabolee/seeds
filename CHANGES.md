@@ -98,3 +98,4 @@
 [2025-11-10 20:43] Improve readability
 [2025-11-17 09:13] Add parameter validation
 [2025-11-17 11:55] Improve module separation
+[2025-11-24 11:13] Improve logging granularity
