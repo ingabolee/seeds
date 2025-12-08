@@ -102,3 +102,4 @@
 [2025-12-01 08:15] Improve logging granularity
 [2025-12-01 08:29] Improve input validation
 [2025-12-08 08:38] Stabilize output format
+[2025-12-08 13:36] Update README with usage notes
