@@ -106,3 +106,4 @@
 [2025-12-16 10:33] Address review comments
 [2025-12-17 19:11] Documentation updates
 [2025-12-18 09:17] Update dependency versions
+[2025-12-18 22:01] Fix edge case in processing logic
