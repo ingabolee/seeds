@@ -105,3 +105,4 @@
 [2025-12-08 13:36] Update README with usage notes
 [2025-12-16 10:33] Address review comments
 [2025-12-17 19:11] Documentation updates
+[2025-12-18 09:17] Update dependency versions
