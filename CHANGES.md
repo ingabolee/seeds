@@ -112,3 +112,4 @@
 [2025-12-26 16:44] Remove debug artifacts
 [2026-01-01 19:57] Code cleanup and formatting
 [2026-01-01 23:36] Improve error messages
+[2026-01-02 11:20] Final cleanup before release
