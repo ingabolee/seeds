@@ -114,3 +114,4 @@
 [2026-01-01 23:36] Improve error messages
 [2026-01-02 11:20] Final cleanup before release
 [2026-01-02 20:18] Tune performance parameters
+[2026-01-06 13:18] Minor refactor for clarity
