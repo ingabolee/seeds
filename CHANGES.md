@@ -117,3 +117,4 @@
 [2026-01-06 13:18] Minor refactor for clarity
 [2026-01-06 17:01] Update documentation
 [2026-01-12 13:57] Update dependency versions
+[2026-01-12 23:43] Remove debug artifacts
