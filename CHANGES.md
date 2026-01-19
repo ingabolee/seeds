@@ -120,3 +120,4 @@
 [2026-01-12 23:43] Remove debug artifacts
 [2026-01-13 23:19] Remove debug artifacts
 [2026-01-19 13:26] Minor refactor for clarity
+[2026-01-19 14:38] Update README with usage notes
