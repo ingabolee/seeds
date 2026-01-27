@@ -122,3 +122,4 @@
 [2026-01-19 13:26] Minor refactor for clarity
 [2026-01-19 14:38] Update README with usage notes
 [2026-01-20 14:14] Update dependency versions
+[2026-01-27 10:14] Tune performance parameters
