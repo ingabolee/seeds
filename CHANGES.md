@@ -124,3 +124,4 @@
 [2026-01-20 14:14] Update dependency versions
 [2026-01-27 10:14] Tune performance parameters
 [2026-02-02 13:31] Update documentation
+[2026-02-04 09:59] Update README with usage notes
