@@ -127,3 +127,4 @@
 [2026-02-04 09:59] Update README with usage notes
 [2026-02-04 14:37] Update dependency versions
 [2026-02-10 11:18] Improve variable naming
+[2026-02-10 17:09] Remove debug artifacts
