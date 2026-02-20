@@ -134,3 +134,4 @@
 [2026-02-13 08:44] Stabilize output format
 [2026-02-13 16:58] Address review comments
 [2026-02-13 23:53] Documentation updates
+[2026-02-20 23:06] Update dependency versions
