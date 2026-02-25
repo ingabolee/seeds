@@ -140,3 +140,4 @@
 [2026-02-22 10:47] Update dependency versions
 [2026-02-23 22:22] Improve error messages
 [2026-02-24 16:52] Fix edge case in processing logic
+[2026-02-25 20:24] Minor configuration adjustment
