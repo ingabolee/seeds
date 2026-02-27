@@ -145,3 +145,4 @@
 [2026-02-26 10:11] Update documentation
 [2026-02-27 00:09] Tune performance parameters
 [2026-02-27 09:20] Update dependency versions
+[2026-02-27 19:13] Improve error messages
