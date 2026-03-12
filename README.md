@@ -35,10 +35,12 @@ To handle the computational load of searching billions of seeds, the implementat
 ## Mathematical Core Logic
 
 The key generation logic in `src/main.rs` is defined as:
-$$Key_N = (PRNG_{high} \ll 64 \mid PRNG_{mid} \ll 32 \mid PRNG_{low}) \& Mask_N \mid MSB_N$$
+
+$$Key_N = ((PRNG_{high} \ll 64) \lor (PRNG_{mid} \ll 32) \lor PRNG_{low}) \land Mask_N \lor MSB_N$$
+
 Where:
-- $Mask_N$ is $(1 \ll N) - 1$
-- $MSB_N$ is $1 \ll (N - 1)$
+- $Mask_N = (1 \ll N) - 1$
+- $MSB_N = 1 \ll (N - 1)$
 
 ## Visualization Pipeline
 
